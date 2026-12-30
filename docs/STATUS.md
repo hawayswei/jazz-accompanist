@@ -6,6 +6,8 @@
 - 建立專案架構
 - 建立 Windows Python 環境，`src/check_env.py` 測試通過
 - 確認兩台分工（見 `DECISIONS.md`）
+- 建立公開 GitHub repo 並上傳
+- Mac 的 Claude Code 全域偏好設定完成
 
 ## 待決定
 - 輸入方式：使用者傾向不用 MIDI 裝置，以 dataset 為主；展示時由誰演奏、如何輸入尚未決定
@@ -26,8 +28,8 @@
 - 尚未測試即時延遲
 
 ## 下一步
-- 建立 GitHub repo（公開或私有待使用者決定）並 push
 - 在 MacBook 依 `docs/SETUP.md` 建立環境並執行 `check_env.py`
 - 比較兩台 `check_env.py` 的訓練時間
-- 將全域 `CLAUDE.md` 的 Mac 版放到 Mac 的 `~/.claude/`；skill 只有 `graphify`、`ponytail` 需手動處理，其餘隨 claude.ai 帳號同步
+- 需要時在 Mac 手動安裝 `graphify`、`ponytail` skill，其餘隨 claude.ai 帳號同步
+- 開始寫模型或報告前，把 repo 改為私有
 - 模型設計另開 session 討論

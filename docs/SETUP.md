@@ -12,6 +12,8 @@ py -3.12 -m venv .venv
 
 ## macOS（Apple Silicon；尚未實測）
 ```bash
+git clone https://github.com/hawayswei/jazz-accompanist.git ~/jazz-accompanist
+cd ~/jazz-accompanist
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python src/check_env.py
