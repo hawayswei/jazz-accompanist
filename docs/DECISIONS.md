@@ -1,0 +1,8 @@
+# 決定紀錄
+
+| 日期 | 決定 | 理由 |
+|---|---|---|
+| 2026-12-30 | 用 section 分類多個 session，不用新版 Project | 不想讓任務堆疊在同一個主對話 |
+| 2026-12-30 | Windows 端專案放在 `D:\jazz-accompanist` | 使用者指定 |
+| 2026-12-30 | Windows 環境用 Python 3.12、venv、PyTorch 2.14.1（CUDA 12.6） | 使用者委託 Claude 選擇；3.12 已安裝，GTX 1650 Ti 實測可用 |
+| 2026-12-30 | MacBook Pro（M4 Pro）為主力：coding、訓練、即時推論與展示；Windows 為輔助：CUDA 專用程式、長時間小型訓練、對照實驗；不足時才用雲端 GPU | Mac 記憶體較大、音訊延遲條件較好；依規格判斷，Mac 尚未實測 |

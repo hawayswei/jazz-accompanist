@@ -1,0 +1,19 @@
+# 大型資料與模型
+/data/
+/models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# 金鑰與個人設定
+.env
+CLAUDE.local.md
+/local/
+.claude/settings.local.json
+
+# 作業系統
+.DS_Store
+Thumbs.db
