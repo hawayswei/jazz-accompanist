@@ -10,3 +10,4 @@
 | 2026-12-30 | 先用 Remote Control 從 Windows 操作 Mac，暫時不用 SSH | 使用者決定；程式仍在 Mac 執行，使用時 Mac 需開機且 Claude 保持開啟 |
 | 2026-12-30 | 兩台共用 `main`，不為電腦各開分支；同時改不同功能時才開 `feature/...` | 避免每次換電腦都要合併 |
 | 2026-12-30 | 用 `tools/sync-panel` 面板查看兩台同步狀態，狀態存於 `refs/sync/*` | GitKraken 看不到另一台未 commit 或未 push 的內容；只上傳匿名狀態 |
+| 2026-12-30 | 面板用 `docs/TOPICS.json` 記錄可改名的大尺度事項，不列任務細項 | 細項與 Claude 內建任務清單重複；事項名稱需跨對話、跨電腦保留 |

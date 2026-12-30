@@ -20,8 +20,7 @@ export type Snapshot = {
   other: Report | null
   commits: Commit[]
   next: string[]
-  /** STATUS.md「目前階段」的兩句短語；沒寫時為空字串。 */
-  stage: { now: string; then: string }
+  topics: Topic[]
   /** 最後一次成功連上 GitHub 的時間；null 表示還沒成功過。 */
   onlineAt: number | null
   /** 最近一次連線或回報的錯誤；空字串表示正常。 */
@@ -29,11 +28,16 @@ export type Snapshot = {
   now: number
 }
 
+/** 大尺度的事項；at 是開始或完成的時間。 */
+export type Topic = { id: string; name: string; status: 'active' | 'done'; machine: string; at: number }
+
 declare module 'claude-code' {
   interface PluginState {
     'sync-panel': {
       snapshot: Shaped<Snapshot | null>
-      isOpened: boolean
+      /** 正在改名的事項 id；空字串表示沒有。 */
+      editing: string
+      isDismissed: boolean
       note: string
     }
   }

@@ -214,13 +214,6 @@ function bullets(markdown: string, title: string): string[] {
 
 export const nextSteps = (markdown: string) => bullets(markdown, '下一步')
 
-export function stageOf(markdown: string) {
-  const lines = bullets(markdown, '目前階段')
-  const pick = (label: string) =>
-    lines.find(line => line.startsWith(`${label}：`))?.slice(label.length + 1).trim() ?? ''
-  return { now: pick('現在'), then: pick('接著') }
-}
-
 export function ago(at: number, now: number): string {
   const minutes = Math.floor(Math.max(0, now - at) / 60_000)
   if (minutes < 1) return '剛剛'
