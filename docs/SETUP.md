@@ -10,7 +10,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe src\check_env.py
 ```
 
-## macOS（Apple Silicon；尚未實測）
+## macOS（Apple Silicon；2026-12-30 於 M4 Pro 實測通過）
 ```bash
 git clone https://github.com/hawayswei/jazz-accompanist.git ~/jazz-accompanist
 cd ~/jazz-accompanist
