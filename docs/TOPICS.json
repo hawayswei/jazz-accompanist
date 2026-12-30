@@ -4,10 +4,10 @@
       "id": "panel-install",
       "name": "兩台安裝面板",
       "isRenamed": false,
-      "status": "active",
+      "status": "done",
       "machine": "Windows",
       "startedAt": "2026-12-30T17:49:33+08:00",
-      "doneAt": null
+      "doneAt": "2026-12-30T17:53:02+08:00"
     },
     {
       "id": "sync-panel",
