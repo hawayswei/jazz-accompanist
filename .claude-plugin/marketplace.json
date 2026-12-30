@@ -1,0 +1,13 @@
+{
+  "name": "jazz-tools",
+  "description": "jazz-accompanist 專案工具",
+  "owner": {
+    "name": "hawayswei"
+  },
+  "plugins": [
+    {
+      "name": "sync-panel",
+      "source": "./tools/sync-panel"
+    }
+  ]
+}

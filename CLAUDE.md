@@ -5,6 +5,7 @@
 ## 工作流程
 - 開始前先讀 `docs/STATUS.md` 與 `docs/DECISIONS.md`。
 - 結束前更新 `docs/STATUS.md`：完成的事、下一步、未解問題。
+- 同時更新 `docs/STATUS.md` 的「目前階段」：`現在：` 與 `接著：` 各一句，12 字以內，讓使用者在同步面板一眼看懂進度。
 - 使用者確認的決定才寫入 `docs/DECISIONS.md`，並附理由；未確認的放在 `STATUS.md` 的「待決定」。
 - 各 session 看不到彼此的對話，重要結論必須寫進 `docs/`。
 - 不要與其他 session 同時修改同一批檔案。

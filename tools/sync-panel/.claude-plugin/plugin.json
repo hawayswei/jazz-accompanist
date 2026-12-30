@@ -1,0 +1,9 @@
+{
+  "name": "sync-panel",
+  "version": "0.1.0",
+  "description": "顯示 Windows 與 Mac 兩台電腦的 jazz-accompanist Git 同步狀態",
+  "author": {
+    "name": "hawayswei"
+  },
+  "types": "./types/index.d.ts"
+}
