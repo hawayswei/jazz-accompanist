@@ -8,6 +8,7 @@
 - 建立 Mac Python 環境，`src/check_env.py` 測試通過，並與 Windows 比較訓練時間
 - 確認兩台分工（見 `DECISIONS.md`）
 - 完成同步面板 `tools/sync-panel`，使用者已確認畫面
+- 在 Windows 與 Mac 安裝同步面板，兩台都已回報狀態到 `refs/sync/*`
 - 建立公開 GitHub repo 並上傳
 - Mac 的 Claude Code 全域偏好設定完成
 
@@ -45,7 +46,6 @@
 這是小型 LSTM 的短測試，不能直接推論到較大的模型或其他架構。
 
 ## 下一步
-- 在 Windows 與 Mac 安裝同步面板
 - 需要時在 Mac 手動安裝 `graphify`、`ponytail` skill，其餘隨 claude.ai 帳號同步
 - 開始寫模型或報告前，把 repo 改為私有
 - 模型設計另開 session 討論
